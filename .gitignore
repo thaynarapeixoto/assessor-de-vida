@@ -1,0 +1,4 @@
+# Contexto de quem usa a skill: deve ficar fora do repositório público.
+perfil-pessoal.md
+.env
+.DS_Store

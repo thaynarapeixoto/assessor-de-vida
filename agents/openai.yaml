@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assessor de Vida"
+  short_description: "Transforma objetivos dispersos em uma semana possível."
+  default_prompt: "Me ajude a organizar a semana a partir do que está importante agora."
